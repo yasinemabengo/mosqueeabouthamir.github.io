@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programme Niveau 1 - Téléchargement de Livres</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="abousans.png" alt="Logo Mosquée" class="logo-img">
+                <div class="logo-text">
+                    <h2 class="mosque-name">Mosquée Abou Thamir</h2>
+                    <p class="program-name"><i class="bi bi-book-fill"></i> Programme Niveau 1</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#livres"><i class="bi bi-bookmark"></i> Livres</a></li>
+                <li><a href="#horaires"><i class="bi bi-clock"></i> Horaires</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero">
+        <div class="hero-content">
+            <h2><i class="bi bi-mortarboard"></i> Bienvenue au Programme Niveau 1</h2>
+            <p><i class="bi bi-download"></i> Téléchargez nos ressources pédagogiques</p>
+        </div>
+    </header>
+
+    <!-- Section Livres -->
+    <section id="livres" class="livres-section">
+        <div class="container">
+            <h2 class="section-title"><i class="bi bi-book"></i> Ressources de Téléchargement</h2>
+            
+            <div class="books-grid">
+                <!-- Livre 1: Al-Anqidah -->
+                <div class="book-card">
+                    <div class="book-icon"><i class="bi bi-journal-text"></i></div>
+                    <h3>Télécharger Livre Al-Anqidah</h3>
+                    <p class="book-description">Comprendre les fondements de la croyance islamique</p>
+                    <div class="book-info">
+                        <span class="file-size"><i class="bi bi-file-pdf"></i> PDF • 2.4 MB</span>
+                    </div>
+                    <button class="btn-download" onclick="telecharger('Akeedah 1.pdf', 'Al-Anqidah')">
+                        <i class="bi bi-download"></i> Télécharger
+                    </button>
+                </div>
+
+                <!-- Livre 2: Jurisprudence -->
+                <div class="book-card">
+                    <div class="book-icon"><i class="bi bi-book-half"></i></div>
+                    <h3>Jurisprudence (Fiqh)</h3>
+                    <p class="book-description">Approfondir les règles et jurisprudence islamique</p>
+                    <div class="book-info">
+                        <span class="file-size"><i class="bi bi-file-pdf"></i> PDF • 3.1 MB</span>
+                    </div>
+                    <button class="btn-download" onclick="telecharger('fiqh.pdf', 'Jurisprudence')">
+                        <i class="bi bi-download"></i> Télécharger
+                    </button>
+                </div>
+
+                <!-- Livre 3: Sciences du Coran -->
+                <div class="book-card">
+                    <div class="book-icon"><i class="bi bi-journal-richtext"></i></div>
+                    <h3>Les Sciences du Coran</h3>
+                    <p class="book-description">Étudier les sciences coraniques et leur application</p>
+                    <div class="book-info">
+                        <span class="file-size"><i class="bi bi-file-pdf"></i> PDF • 2.8 MB</span>
+                    </div>
+                    <button class="btn-download" onclick="telecharger('ulumu.pdf', 'Sciences du Coran')">
+                        <i class="bi bi-download"></i> Télécharger
+                    </button>
+                </div>
+
+                <!-- Livre 4: Langue Arabe -->
+                <div class="book-card">
+                    <div class="book-icon"><i class="bi bi-translate"></i></div>
+                    <h3>Langue Arabe Niveau 1</h3>
+                    <p class="book-description">Maîtriser les bases de la langue arabe</p>
+                    <div class="book-info">
+                        <span class="file-size"><i class="bi bi-file-pdf"></i> PDF • 1.9 MB</span>
+                    </div>
+                    <button class="btn-download" onclick="telecharger('arabe 1.pdf', 'Langue Arabe')">
+                        <i class="bi bi-download"></i> Télécharger
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Horaires -->
+    <section id="horaires" class="horaires-section">
+        <div class="container">
+            <h2 class="section-title"><i class="bi bi-calendar-check"></i> Horaires des Cours</h2>
+            
+            <div class="horaires-grid">
+                <!-- Samedi -->
+                <div class="horaire-card">
+                    <div class="jour-header samedi">
+                        <h3>Samedi</h3>
+                    </div>
+                    <div class="cours-list">
+                        <div class="cours-item">
+                            <i class="bi bi-building"></i>
+                            <div class="cours-details">
+                                <p class="cours-nom">Al-Anqidah</p>
+                                <p class="cours-heure"><i class="bi bi-clock"></i> 10:00 - 12:00</p>
+                            </div>
+                        </div>
+                        <div class="cours-item">
+                            <i class="bi bi-book"></i>
+                            <div class="cours-details">
+                                <p class="cours-nom">Les Sciences du Coran</p>
+                                <p class="cours-heure"><i class="bi bi-clock"></i> 14:00 - 16:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dimanche -->
+                <div class="horaire-card">
+                    <div class="jour-header dimanche">
+                        <h3>Dimanche</h3>
+                    </div>
+                    <div class="cours-list">
+                        <div class="cours-item">
+                            <i class="bi bi-translate"></i>
+                            <div class="cours-details">
+                                <p class="cours-nom">Langue Arabe</p>
+                                <p class="cours-heure"><i class="bi bi-clock"></i> 10:00 - 12:00</p>
+                            </div>
+                        </div>
+                        <div class="cours-item">
+                            <i class="bi bi-scale"></i>
+                            <div class="cours-details">
+                                <p class="cours-nom">Jurisprudence</p>
+                                <p class="cours-heure"><i class="bi bi-clock"></i> 14:00 - 16:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Notification -->
+    <div id="notification" class="notification"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p><i class="bi bi-c-circle"></i> 2026 Programme Niveau 1 - Tous droits réservés</p>
+            <p><i class="bi bi-calendar-event"></i> Dernière mise à jour: 8 avril 2026</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
